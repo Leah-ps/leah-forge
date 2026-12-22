@@ -1,10 +1,26 @@
 # Leah Forge｜白話開發助手
 
-[**下載完整分享包（ZIP）**](https://github.com/Leah-ps/leah-forge/releases/latest/download/Leah-Forge.zip)　·　[線上看四頁教學](downloads/Leah-Forge-Guide.pdf)　·　[只下載教學（PDF）](https://github.com/Leah-ps/leah-forge/releases/latest/download/Leah-Forge-Guide.pdf)
+[**下載完整分享包（ZIP）**](https://github.com/Leah-ps/leah-forge/releases/latest/download/Leah-Forge.zip)　·　[線上看六頁教學](downloads/Leah-Forge-Guide.pdf)　·　[只下載教學（PDF）](https://github.com/Leah-ps/leah-forge/releases/latest/download/Leah-Forge-Guide.pdf)
 
 **說出你想看到的結果，讓 Codex 幫你做出來，再一起確認它真的能用。**
 
 Leah Forge 是給沒有程式背景的人使用的 Codex 技能。你可以說「手機上按了沒反應」，不用先知道哪一段程式出了問題。它會用繁體中文說明查到什麼、建議怎麼處理，以及哪些地方還沒測到。
+
+## v1.1.0 有五種新用法
+
+不用先選模式。只要說出你的情境，助手就能搭配使用。分享包裡的 `01-複製用語.txt` 有 14 段可直接貼到對話的文字。
+
+| 功能 | 你可以這樣說 | 助手會怎麼做 |
+| --- | --- | --- |
+| 新手引導 | 想做個午餐登記工具，不知道怎麼開始。 | 畫出最簡單的操作流程，先問最重要的一件事。 |
+| 主動思考 | 這份報名表有沒有什麼漏想？ | 找容易出錯的情況，教你分開測同名與重複送出。 |
+| 風險提醒 | 通知發送逾時，再按一次會怎樣？ | 先核對是否已送出、能否查到費用，再判斷要不要重試。 |
+| 邊做邊學 | 邊做邊教，讓我也能自己驗算。 | 解釋一次關鍵選擇，給你能自己核對的方法。 |
+| 專案交接 | 換電腦前幫我整理進度。 | 列出成果、未測項目、要帶走的檔案，寫好下個對話的開場白。 |
+
+提醒功能靠助手依情境判斷。授權刪檔、發信、扣款或上線之前，仍請自己核對範圍。換電腦時請另外移轉允許攜帶的工作檔案，交接文字不會自動同步檔案。
+
+**已經裝過嗎？** 下載新版到另一個資料夾，直接看教學第 6 頁，用第 14 段請助手先檢查舊版。確認是未修改的 v1.0.0 才會先備份再更新。若原來有自訂設定，請先保留並比對差異。
 
 ## 第一次安裝
 

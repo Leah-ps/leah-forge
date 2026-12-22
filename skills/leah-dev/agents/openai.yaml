@@ -1,7 +1,7 @@
 interface:
   display_name: "Leah Forge｜白話開發助手"
-  short_description: "用白話描述想做的功能或遇到的問題，協助開發、找原因，改完再測給你看"
-  default_prompt: "請用 $leah-dev 幫我處理這個開發需求，用白話告訴我做了什麼、怎麼確認有效，還有哪些地方沒測到。"
+  short_description: "陪新手開始開發，找出容易漏掉的細節，提醒風險，邊做邊教並整理專案交接"
+  default_prompt: "請用 $leah-dev 協助我處理這個開發需求，用白話說明下一步、需要留意的風險，以及怎麼確認做好了。"
 
 policy:
   allow_implicit_invocation: true
