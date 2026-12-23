@@ -1,24 +1,28 @@
-# Leah Forge｜白話開發助手
+# StepForge｜白話開發助手
 
-[**下載完整分享包（ZIP）**](https://github.com/Leah-ps/leah-forge/releases/latest/download/Leah-Forge.zip)　·　[線上看七頁教學](downloads/Leah-Forge-Guide.pdf)　·　[只下載教學（PDF）](https://github.com/Leah-ps/leah-forge/releases/latest/download/Leah-Forge-Guide.pdf)
+[**下載完整分享包（ZIP）**](https://github.com/Leah-ps/step-forge/releases/latest/download/StepForge.zip)　·　[線上看七頁教學](downloads/StepForge-Guide.pdf)　·　[只下載教學（PDF）](https://github.com/Leah-ps/step-forge/releases/latest/download/StepForge-Guide.pdf)
 
-**說出你想看到的結果，讓 Codex 幫你做出來，再一起確認它真的能用。**
+**用白話說出想法，一步步打造產品。**
 
-Leah Forge 是給沒有程式背景的人使用的 Codex 技能。你可以說「手機上按了沒反應」，不用先知道哪一段程式出了問題。它會用繁體中文說明查到什麼、建議怎麼處理，以及哪些地方還沒測到。
+StepForge 是給沒有程式背景的人使用的 Codex 技能。你可以說「手機上按了沒反應」，不用先知道哪一段程式出了問題。它會用繁體中文說明查到什麼、建議怎麼處理，以及哪些地方還沒測到。
 
-## v1.2.0 先抓住你要的結果
+## v1.3.0 使用新名稱 StepForge
+
+在技能清單搜尋 **StepForge**，或輸入 `$step-forge`。如果你已經用過 v1.0.0 至 v1.2.0，請把新版解壓到另一個空資料夾，照教學第 6 頁貼第 14 段。助手會先核對舊版，再備份並改名。若有自訂內容或多份安裝，請保留原檔並比對差異。
+
+## 先抓住你要的結果
 
 舉例來說，你想讓同事用手機參加尾牙抽獎，大螢幕公布結果。怎麼知道助手有沒有聽懂？可以用分享包的 `01-複製用語.txt` 第 15～17 段試試看。
 
-| 這次的改進 | 你會看到什麼 |
+| 引導方式 | 你會看到什麼 |
 | --- | --- |
 | 需求分級 | 手機參加和大螢幕開獎先做。若你說動畫以後再加、這次用不到帳號交接，這兩項都先不做。 |
 | 提問節制 | 資訊夠就停。討論累積 3～5 題時，先整理已決定的事、怎麼驗收、還缺什麼。無須湊滿題數。 |
 | 防止偏題 | 說「只想考考助手」時，先示範一條流程和驗收方法就停，不建立抽獎專案。說「扯遠了」時，回到你原來的目標。 |
 
-**想先試助手？** 選好 Leah Forge，貼下面這段。只要看它怎麼回答就好。
+**想先試助手？** 選好 StepForge，貼下面這段。只要看它怎麼回答就好。
 
-> 我想測試 Leah Forge 會怎麼引導我。考題是「我想做一個公司尾牙抽獎系統，讓大家可以用手機參加，現場可以用大螢幕投影抽獎」。只示範你的回答。
+> 我想測試 StepForge 會怎麼引導我。考題是「我想做一個公司尾牙抽獎系統，讓大家可以用手機參加，現場可以用大螢幕投影抽獎」。只示範你的回答。
 
 你可以核對它是否說清楚誰用手機參加、誰開獎、螢幕上會出現什麼，以及如何確認中獎者確實有參加。進一步練習請看教學第 7 頁。
 
@@ -36,38 +40,36 @@ Leah Forge 是給沒有程式背景的人使用的 Codex 技能。你可以說�
 
 提醒功能靠助手依情境判斷。授權刪檔、發信、扣款或上線之前，仍請自己核對範圍。換電腦時請另外移轉允許攜帶的工作檔案，交接文字不會自動同步檔案。
 
-**已經裝過嗎？** 將新版解壓到另一個資料夾，直接看教學第 6 頁，用第 14 段請助手先檢查版本。確認是未修改的 v1.0.0 或 v1.1.0 才先備份再更新。若有多份安裝或自訂設定，先保留並比對差異。
-
 ## 第一次安裝
 
 請準備 Windows 或 Mac 電腦，以及能使用 Codex 的帳號。下載分享包不用登入 GitHub。還沒有 Codex 的話，先安裝 [ChatGPT 桌面版](https://chatgpt.com/download/)，登入自己的帳號後選擇 Codex。
 
 1. **下載並解壓縮。** 點上方的「下載完整分享包」。Windows 請在 ZIP 上按右鍵，選「全部解壓縮」。Mac 請連按兩下。
-2. **打開教學。** 先讀 `00-先讀我.pdf`。在 Codex 開啟同時看得到這份教學和 `leah-dev` 的資料夾。
-3. **複製一段話。** 打開 `01-複製用語.txt`，把第 1 段貼給 Codex。等安裝完成後，在新對話的技能清單找 `Leah Forge` 或 `leah-dev`。
+2. **打開教學。** 先讀 `00-先讀我.pdf`。在 Codex 開啟解壓後的 `StepForge` 資料夾，確認裡面有三個檔案和一個 `step-forge` 子資料夾。
+3. **複製一段話。** 打開 `01-複製用語.txt`，把第 1 段貼給 Codex。等安裝完成後，在新對話的技能清單找 `StepForge` 或 `step-forge`。
 4. **選一個練習。** 只想看回答就貼第 15 段。想動手做網頁就依序貼第 2、3 段，用 `02-練習名單.txt` 做報名網頁。5 筆資料中，A02 重複一次，兩位同名的小雨都要保留。結果應該有 4 筆。
 
-如果直接下載沒有反應，可以改用[備用分享包](https://raw.githubusercontent.com/Leah-ps/leah-forge/main/downloads/Leah-Forge.zip)。分享包已包含教學和助手，不用另外下載原始碼。
+如果直接下載沒有反應，可以改用[備用分享包](https://raw.githubusercontent.com/Leah-ps/step-forge/main/downloads/StepForge.zip)。分享包已包含教學和助手，不用另外下載原始碼。
 
 ## 第一次用，就從一句話開始
 
-在 Codex 開啟要處理的資料夾，選取助手後，把下列情境換成自己的。若已透過技能選單選好助手，可以省略開頭的 `$leah-dev`。
+在 Codex 開啟要處理的資料夾，選取助手後，把下列情境換成自己的。若已透過技能選單選好助手，可以省略開頭的 `$step-forge`。
 
 **只想知道哪裡出錯**
 
-> $leah-dev 我在手機上按「送出」後，畫面一直轉。請先查原因，用白話告訴我你看到什麼，先不要改。
+> $step-forge 我在手機上按「送出」後，畫面一直轉。請先查原因，用白話告訴我你看到什麼，先不要改。
 
 **想做一個新工具**
 
-> $leah-dev 幫我做一個本機用的報名表。填完名字和場次，按送出就能看到名單。先用假名字試，連按兩次也只能出現一筆。
+> $step-forge 幫我做一個本機用的報名表。填完名字和場次，按送出就能看到名單。先用假名字試，連按兩次也只能出現一筆。
 
 **想知道修好了沒**
 
-> $leah-dev 請在本機修好重複報名的問題，先不要上線。用同一組資料比較修改前後，也測看看兩個同名的人能不能分別報名。
+> $step-forge 請在本機修好重複報名的問題，先不要上線。用同一組資料比較修改前後，也測看看兩個同名的人能不能分別報名。
 
 **想學怎麼判斷**
 
-> $leah-dev 帶我看這次為什麼會重複報名。先讓我猜問題在哪一步，再用你找到的證據教我怎麼判斷。
+> $step-forge 帶我看這次為什麼會重複報名。先讓我猜問題在哪一步，再用你找到的證據教我怎麼判斷。
 
 ## 怎麼看驗收結果
 
@@ -77,10 +79,10 @@ Leah Forge 是給沒有程式背景的人使用的 Codex 技能。你可以說�
 
 ## 另一種安裝方式
 
-如果只想安裝助手，手邊的 Codex 也有 Skill Installer，可以直接貼上這段。已經裝好的使用者不用再裝。
+第一次安裝且只需要技能時，也可以在有 Skill Installer 的 Codex 貼上這段。舊版使用者請改用分享包的第 14 段。
 
-> 請用 $skill-installer 從 GitHub 的 Leah-ps/leah-forge 安裝 skills/leah-dev。若已經有同名技能，先保留原版並告訴我差異。
+> 請用 $skill-installer 從 GitHub 的 Leah-ps/step-forge 安裝 skills/step-forge。安裝前若發現同名技能或舊版白話開發助手，請保留原版，先告訴我差異。
 
-安裝後在新對話的技能清單搜尋 `leah-dev`。如果找不到，請先完整關閉 Codex 再重開。也可以查看 [OpenAI 技能使用說明](https://learn.chatgpt.com/docs/build-skills)。實際能測到哪一步取決於可用的權限、設備、資料與服務。
+安裝後在新對話的技能清單搜尋 `step-forge`。如果找不到，請先完整關閉 Codex 再重開。也可以查看 [OpenAI 技能使用說明](https://learn.chatgpt.com/docs/build-skills)。實際能測到哪一步取決於可用的權限、設備、資料與服務。
 
-[查看助手的工作方式](skills/leah-dev/SKILL.md) · [查看顯示名稱與啟用設定](skills/leah-dev/agents/openai.yaml)
+[查看助手的工作方式](skills/step-forge/SKILL.md) · [查看顯示名稱與啟用設定](skills/step-forge/agents/openai.yaml)

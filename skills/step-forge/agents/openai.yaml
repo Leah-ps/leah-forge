@@ -1,0 +1,7 @@
+interface:
+  display_name: "StepForge｜白話開發助手"
+  short_description: "幫新手分清先做什麼，問到足夠就停，從開發、測試陪你走到交接"
+  default_prompt: "請用 $step-forge 依照這次的目標，用白話說明先做什麼、如何驗收，有關鍵資訊不足時再問我。"
+
+policy:
+  allow_implicit_invocation: true
